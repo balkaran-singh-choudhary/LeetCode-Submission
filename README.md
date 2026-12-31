@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/balkaran-singh-choudhary/LeetCode-Submission/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/balkaran-singh-choudhary/LeetCode-Submission/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/balkaran-singh-choudhary/LeetCode-Submission/tree/master/1901-find-a-peak-element-ii) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/balkaran-singh-choudhary/LeetCode-Submission/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
 |  |
 | ------- |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/balkaran-singh-choudhary/LeetCode-Submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/balkaran-singh-choudhary/LeetCode-Submission/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -94,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/balkaran-singh-choudhary/LeetCode-Submission/tree/master/0268-missing-number) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/balkaran-singh-choudhary/LeetCode-Submission/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
